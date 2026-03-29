@@ -58,7 +58,7 @@ function Confirmacion(){
             className="btn yes"
             onClick={() => setRespuesta("si")}
           >
-            ✔ Sí puedo asistir
+            <span className="ico-yes">✔</span> Sí puedo asistir
           </button>
 
           <button 

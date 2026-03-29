@@ -1,4 +1,5 @@
 import "./css/global.css"
+import useProteccion from "./hooks/useProteccion"
 import IntroSobre from "./components/IntroSobre"
 import Hero from "./components/Hero"
 import Fecha from "./components/Fecha"
@@ -9,6 +10,7 @@ import conejita from "./assets/images/conejita.png"
 import { useEffect, useState } from "react"
 
 function App(){
+  useProteccion()
 
   const [scrolled, setScrolled] = useState(false)
   const [opened, setOpened] = useState(false) // 👈 NUEVO
